@@ -37,4 +37,6 @@ Each review gets one of 4 labels:
 
 ## Training Data and Model Weights
 - **Public Training/Validation Sets:** Kazakh reviews from `IS2AI/KazSAnDRA` (GitHub) and Russian reviews from `Hplss/wb-review-dataset` (Hugging Face), checked for zero text overlap with `data/test/test_reviews.csv`.
-- **Saved Model Weights:** *(Add your Google Drive link here after running Colab)*
+- **Saved Model Weights:** https://drive.google.com/drive/folders/15trhJGnK6_yyoyg_hRpUcDQnk_2wQNiY?usp=sharing
+- **Hardware:** Google Colab Tesla T4 GPU
+- **How to Rerun:** Open `notebooks/train_and_eval.ipynb` in Google Colab (T4 GPU) and run Cells 1–4. Cell 4 recomputes the test metrics directly from `results/test_predictions.csv`.

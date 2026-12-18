@@ -1,0 +1,9 @@
+run_name,model,seed,lr,epochs,frozen,val_macro_f1,test_accuracy,test_macro_f1,notes
+lstm_scratch_seed42,LSTM_from_scratch,42,0.001,8,False,0.5267,0.5217,0.4897,Baseline word-level LSTM
+lstm_scratch_seed123,LSTM_from_scratch,123,0.001,8,False,0.545,0.4957,0.4885,Baseline word-level LSTM
+lstm_scratch_seed999,LSTM_from_scratch,999,0.001,8,False,0.5507,0.4261,0.4229,Baseline word-level LSTM
+mdistilbert_finetuned_seed42,distilbert-base-multilingual-cased,42,2e-05,3,False,0.5401,0.3739,0.3792,Fine-tuned multilingual DistilBERT
+mdistilbert_finetuned_seed123,distilbert-base-multilingual-cased,123,2e-05,3,False,0.593,0.2957,0.2805,Fine-tuned multilingual DistilBERT
+mdistilbert_finetuned_seed999,distilbert-base-multilingual-cased,999,2e-05,3,False,0.5853,0.2261,0.2165,Fine-tuned multilingual DistilBERT
+mdistilbert_frozen_seed42,distilbert-base-multilingual-cased,42,0.001,3,True,0.4121,0.2783,0.2749,Choice test: frozen pretrained encoder
+mdistilbert_highlr_neg_seed42,distilbert-base-multilingual-cased,42,0.005,3,False,0.1004,0.2522,0.1007,Negative result: lr=5e-3 breaks pretrained weights
